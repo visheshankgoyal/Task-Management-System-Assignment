@@ -1,0 +1,17 @@
+spring.application.name=Assignment
+spring.datasource.url=jdbc:mysql://localhost:3303/assignment_db?createDatabaseIfNotExist=true
+spring.datasource.username=root
+spring.datasource.password=root
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+server.port=8081
+
+# JWT Secret (Must be at least 32 characters)
+# IMPORTANT: Change this to a secure random string in production!
+assignment.app.jwtSecret=SecretKeyForJWTDemoAssignmentProject2026
+assignment.app.jwtExpirationMs=86400000
+
+# Enable Swagger UI
+springdoc.swagger-ui.enabled=true
+springdoc.api-docs.enabled=true
+springdoc.swagger-ui.path=/swagger-ui.html

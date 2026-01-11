@@ -1,0 +1,40 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Metadata
+.metadata/
+
+/target/
+.settings/
+.classpath
+.project
+*.class
+
+node_modules/
+build/
+.env
+.DS_Store
