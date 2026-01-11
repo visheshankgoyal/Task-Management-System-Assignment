@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Task Management System - Full Stack Application
 
 A complete full-stack application with Spring Boot backend and React frontend, featuring JWT authentication, role-based access control, and task management.
@@ -233,3 +234,7 @@ Backend Developer Assignment
 ---
 
 **Note**: Make sure to update database credentials and JWT secret before deploying to production!
+=======
+# Task-Management-System-Assignment
+Project for managing different tasks for each users.
+>>>>>>> 779808f906858517ae672a928e94a314c50ee630
